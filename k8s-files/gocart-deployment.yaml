@@ -3,8 +3,10 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: gocart-deployment
+  namespace: gocart
   labels:
     app: gocart
+
 spec:
   replicas: 2
 
@@ -18,11 +20,6 @@ spec:
         app: gocart
 
     spec:
-      imagePullSecrets:
-        - name: ecr-registry-secret
-        - name: ecr-secret
-    
-
       containers:
         - name: gocart
           image: 732231074792.dkr.ecr.ap-south-1.amazonaws.com/mega_project01:4
