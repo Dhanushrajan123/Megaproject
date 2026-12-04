@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: gocart
-          image: 732231074792.dkr.ecr.ap-south-1.amazonaws.com/mega_project01:4
+          image: 732231074792.dkr.ecr.ap-south-1.amazonaws.com/mega_project01:5
           imagePullPolicy: Always
 
           ports:
